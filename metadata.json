@@ -1,0 +1,9 @@
+
+{
+  "name": "Al Murshid",
+  "description": "A modern, AI-powered personal finance tracker inspired by YNAB, featuring receipt scanning, budgeting, and bilingual support.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
